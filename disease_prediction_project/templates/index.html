@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Disease Prediction</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f7f8;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .container {
+            background: #fff;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+            width: 400px;
+        }
+        h2 {
+            text-align: center;
+            color: #333;
+        }
+        label {
+            display: block;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+        input {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+        }
+        input[type="submit"] {
+            background: #28a745;
+            color: #fff;
+            border: none;
+            margin-top: 20px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        input[type="submit"]:hover {
+            background: #218838;
+        }
+     </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Patient Details</h2>
+        <form action="/predict" method="post">
+            <label>Pregnancies:</label>
+            <input type="number" name="pregnancies" required>
+
+            <label>Glucose:</label>
+            <input type="number" name="glucose" required>
+
+            <label>Blood Pressure:</label>
+            <input type="number" name="bp" required>
+
+            <label>Skin Thickness:</label>
+            <input type="number" name="skin" required>
+
+            <label>Insulin:</label>
+            <input type="number" name="insulin" required>
+
+            <label>BMI:</label>
+            <input type="text" name="bmi" required>
+
+            <label>Diabetes Pedigree Function:</label>
+            <input type="text" name="dpf" required>
+
+            <label>Age:</label>
+            <input type="number" name="age" required>
+
+            <input type="submit" value="Predict">
+        </form>
+    </div>
+</body>
+</html>
